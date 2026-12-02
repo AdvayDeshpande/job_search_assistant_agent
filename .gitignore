@@ -1,0 +1,26 @@
+# Virtual environment
+job_search/
+
+# Secrets
+.env
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# VS Code
+.vscode/
+
+# Database 
+*.db
+*.sqlite
+
+# Local database files
+data/
+*.db
+
+# Your real résumé (personal data)
+profile/resume.md
+output/
