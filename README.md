@@ -100,16 +100,16 @@ The résumé can be in a different language than the job ad. Here the job ad is 
 
 | Feature | Status |
 |---|---|
-| Common `Job` data model and source-adapter architecture | ✅ Done |
-| Lever public API adapter | ✅ Done |
-| Manual job entry (for LinkedIn, StepStone, Xing, Indeed, ...) | ✅ Done |
-| SQLite storage with status tracking and analysis history | ✅ Done |
-| LLM fit analysis with evidence verification and deterministic scoring | ✅ Done |
-| Résumé edit suggestions with guardrails and interactive review | ✅ Done |
-| **MCP server** exposing the core functions as tools for AI clients (`search_jobs`, `get_job_details`, `analyze_job_fit`, `suggest_resume_edits`, `update_job_status`) | 🚧 In progress |
-| **Evaluation set** measuring how reliably the guardrails catch invented claims | 🚧 Planned |
-| Second ATS adapter (Greenhouse / Personio) to prove the adapter design scales | 🚧 Planned |
-| Additional open job sources (e.g. Bundesagentur für Arbeit job search) | 🚧 Planned |
+| Common `Job` data model and source-adapter architecture | Done |
+| Lever public API adapter | Done |
+| Manual job entry (for LinkedIn, StepStone, Xing, Indeed, ...) | Done |
+| SQLite storage with status tracking and analysis history | Done |
+| LLM fit analysis with evidence verification and deterministic scoring | Done |
+| Résumé edit suggestions with guardrails and interactive review | Done |
+| **MCP server** exposing the core functions as tools for AI clients (`search_jobs`, `get_job_details`, `analyze_job_fit`, `suggest_resume_edits`, `update_job_status`) | In progress |
+| **Evaluation set** measuring how reliably the guardrails catch invented claims | Planned |
+| Second ATS adapter (Greenhouse / Personio) to prove the adapter design scales | Planned |
+| Additional open job sources (e.g. Bundesagentur für Arbeit job search) | Planned |
 
 ### Where the MCP server fits
 
